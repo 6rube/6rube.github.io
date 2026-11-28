@@ -6,10 +6,10 @@
     <div class="barcode_font color-primary date">{{site.time | date: "%b %d, %Y" }}</div>
 
     {%- for page in site.pages -%}
-    {%- if page.name != "style.scss" and page.name != "/feed.xml" -%}
+    {%- if page.icon -%}
         <div style="display:grid;">
-            <a class="btn clickable" class="active" href="{{page.url}}">
-                <img class="badge" src="{{page.icon}}" alt="{{page.icon}}"> 
+            <a class="btn clickable" href="{{ page.url | relative_url }}">
+                <img class="badge" src="{{ page.icon | relative_url }}" alt="{{page.icon}}">
                 <span style="vertical-align:middle">&nbsp;{{page.name}}</span>
             </a>
         </div>

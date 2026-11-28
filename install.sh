@@ -1,5 +1,7 @@
-rvm install "ruby-2.6.6"
-rvm use 2.6
-gem install bundler:2.3.14
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+
+bundle config set --local path vendor/bundle
 bundle install
-bundle exec jekyll serve
+exec bundle exec jekyll serve --livereload --host 127.0.0.1 "$@"

@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-<div class="card" style="width:99%">
+<div class="card center" style="width:99%">
     <h2>{{page.title}}</h2>
     <img src="{{ page.img | relative_url }}" style="width: 50%; border-radius: 8px;" alt="default">
     {%- assign date_format = site.brutal.date_format | default: "%b %-d, %Y" -%}
@@ -14,7 +14,7 @@ layout: default
     <div class="card card-primary" style="width:99%">
         
         {%- for categorie in page.categories -%}
-            <a href="{{site.url}}/Categories.html#jump_{{categorie}}">{{categorie}}</a>
+            <a href="{{ '/Categories.html' | relative_url }}#jump_{{categorie}}">{{categorie}}</a>
         {%- endfor -%}
     </div>
 </div>

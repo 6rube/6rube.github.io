@@ -7,7 +7,7 @@ img: /assets/img/2022.svg
 ---
 I added a showcase CSS item.
 <div class="showcase">
-<div class="showcase-image"><img src="/assets/img/bg.svg" style="width:15rem" alt="{{post.title}}_IMG"></div>
+<div class="showcase-image"><img src="{{ '/assets/img/bg.svg' | relative_url }}" style="width:15rem" alt="{{post.title}}_IMG"></div>
 <div class="card clickable">This is an Example</div>
 </div>
 

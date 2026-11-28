@@ -36,7 +36,7 @@
 <script>
     var random = Math.floor(Math.random() * 7) + 1;
     console.log(random)
-    document.getElementById("bg").style.backgroundImage = "url('/assets/img/background"+random+".svg')";
+    document.getElementById("bg").style.backgroundImage = "url('{{ '/assets/img/' | relative_url }}background"+random+".svg')";
 </script>
 </body>
 

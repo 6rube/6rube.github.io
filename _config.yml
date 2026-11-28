@@ -32,6 +32,14 @@ github_username:  6rube
 plugins:
   - jekyll-feed
 
+# Keep development files and installed dependencies out of the published site.
+exclude:
+  - vendor/
+  - README.md
+  - install.sh
+  - brutal_theme.gemspec
+  - LICENSE.txt
+
 # Exclude from processing.
 # The following items will not be processed, by default.
 # Any item listed under the `exclude:` key here will be automatically added to
